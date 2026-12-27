@@ -1,0 +1,16 @@
+{
+  "name": "Lolo Español Arcade",
+  "short_name": "Lolo Español",
+  "description": "Interactive Spanish (ELE) games arcade hosted by Lolo — created for Carol Serra's students of all ages.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F6F1E7",
+  "theme_color": "#168A5C",
+  "icons": [
+    {
+      "src": "./mascot/lolo_welcome.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
