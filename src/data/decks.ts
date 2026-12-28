@@ -152,6 +152,84 @@ export const BUILTIN_DECKS: Deck[] = [
       { id: 'db7', es: 'Por lo tanto', en: 'Consequently / therefore', emoji: '📌', exampleEs: 'Dominas el vocabulario; por lo tanto, apruebas.', hint: 'High-scoring written essay phrase' },
       { id: 'db8', es: 'Antes de que empiece', en: 'Before it begins', emoji: '🎬', exampleEs: 'Respira antes de que empiece la prueba.', hint: 'antes de que + subjunctive ALWAYS' }
     ]
+  },
+
+  // ================= CAROL'S REAL CLASSROOM LESSONS (SANITIZED) =================
+  {
+    id: 'kids-hobbies-play',
+    titleEs: 'Pasatiempos y Juegos',
+    titleEn: 'Hobbies & Play',
+    track: 'kids',
+    level: 'A1 Kids',
+    emoji: '🎨',
+    accent: '#1AA6A0',
+    descriptionEs: 'Adaptado de la clase real de Carol sobre gustos, pasatiempos y alfabeto para niños.',
+    descriptionEn: 'Adapted from Carol’s real classroom lesson on hobbies, likes, and alphabet play.',
+    items: [
+      { id: 'kh1', es: 'Me gusta pintar', en: 'I like to paint', emoji: '🎨', exampleEs: 'En mi tiempo libre me gusta pintar.', hint: 'Use me gusta + infinitive verb' },
+      { id: 'kh2', es: 'Jugar al fútbol', en: 'To play soccer', emoji: '⚽', exampleEs: 'Los sábados me encanta jugar al fútbol.', hint: 'jugar + al + masculine sport' },
+      { id: 'kh3', es: 'Escuchar música', en: 'To listen to music', emoji: '🎵', exampleEs: 'Me gusta escuchar música alegre.', hint: 'Accent on ú: MÚ-si-ca' },
+      { id: 'kh4', es: 'Leer cuentos', en: 'To read stories', emoji: '📚', exampleEs: 'Antes de dormir leo cuentos.', hint: ' cuento = short story' },
+      { id: 'kh5', es: 'Bailar con amigos', en: 'To dance with friends', emoji: '💃', exampleEs: 'Nos gusta bailar con amigos en la fiesta.', hint: 'nos gusta = we like' },
+      { id: 'kh6', es: 'Nadar en la piscina', en: 'To swim in the pool', emoji: '🏊', exampleEs: 'En verano prefiero nadar en la piscina.', hint: 'Silent c? No, sc sounds like s' }
+    ]
+  },
+  {
+    id: 'adults-ser-estar',
+    titleEs: 'Pronombres y Ser vs. Estar',
+    titleEn: 'Pronouns & Ser vs. Estar',
+    track: 'adults',
+    level: 'A1–A2',
+    emoji: '🧭',
+    accent: '#7A5A1E',
+    descriptionEs: 'Basado en la presentación real de Carol para dominar identidad (Ser) vs. estado/lugar (Estar).',
+    descriptionEn: 'Based on Carol’s real classroom deck mastering identity (Ser) vs. state/location (Estar).',
+    items: [
+      { id: 'se1', es: 'Yo soy profesora', en: 'I am a teacher', emoji: '👩‍🏫', exampleEs: 'Yo soy profesora de español.', hint: 'Profession -> SER' },
+      { id: 'se2', es: 'Estoy en Abu Dabi', en: 'I am in Abu Dhabi', emoji: '📍', exampleEs: 'Hoy estoy en Abu Dabi.', hint: 'Location -> ESTAR' },
+      { id: 'se3', es: 'Estamos muy felices', en: 'We are very happy', emoji: '😄', exampleEs: 'Estamos muy felices en la clase.', hint: 'Emotion/mood -> ESTAR' },
+      { id: 'se4', es: 'Ella es amable', en: 'She is kind', emoji: '💛', exampleEs: 'Mi compañera es muy amable.', hint: 'Personality trait -> SER' },
+      { id: 'se5', es: 'La sopa está caliente', en: 'The soup is hot', emoji: '🍲', exampleEs: 'Cuidado, la sopa está caliente.', hint: 'Temporary temperature -> ESTAR' },
+      { id: 'se6', es: 'Son las tres', en: 'It is three o’clock', emoji: '🕒', exampleEs: 'Ya son las tres de la tarde.', hint: 'Time -> SER' }
+    ]
+  },
+  {
+    id: 'adults-bota-reflexivos',
+    titleEs: 'La Bota y Reflexivos',
+    titleEn: 'Boot Verbs & Reflexives',
+    track: 'adults',
+    level: 'A2–B1',
+    emoji: '👢',
+    accent: '#D94E34',
+    descriptionEs: 'De la clase real de Carol: verbos de cambio vocálico (La Bota) y rutinas diarias.',
+    descriptionEn: 'From Carol’s real class: stem-changing boot verbs (La Bota) and daily routines.',
+    items: [
+      { id: 'br1', es: 'Me despierto temprano', en: 'I wake up early', emoji: '⏰', exampleEs: 'Siempre me despierto temprano.', hint: 'e -> ie inside the boot (despertarse)' },
+      { id: 'br2', es: 'Prefiero el café', en: 'I prefer coffee', emoji: '☕', exampleEs: 'Por la mañana prefiero el café.', hint: 'e -> ie: preferir -> prefiero' },
+      { id: 'br3', es: 'Nos levantamos juntos', en: 'We get up together', emoji: '🌅', exampleEs: 'Nosotros nos levantamos a las siete.', hint: 'Nosotros stays outside the boot!' },
+      { id: 'br4', es: 'Vuelvo a casa', en: 'I return home', emoji: '🏠', exampleEs: 'Después de clase vuelvo a casa.', hint: 'o -> ue: volver -> vuelvo' },
+      { id: 'br5', es: 'Se ducha rápido', en: 'He/she showers quickly', emoji: '🚿', exampleEs: 'Antes de salir se ducha rápido.', hint: 'Reflexive pronoun se for él/ella' },
+      { id: 'br6', es: 'Pido un favor', en: 'I ask for a favor', emoji: '🙏', exampleEs: 'Hoy te pido un favor pequeño.', hint: 'e -> i: pedir -> pido' }
+    ]
+  },
+  {
+    id: 'adults-cumpleanos-b1',
+    titleEs: 'Celebraciones y Cumpleaños',
+    titleEn: 'Birthdays & Culture (B1.3)',
+    track: 'dele',
+    level: 'B1.3',
+    emoji: '🎂',
+    accent: '#168A5C',
+    descriptionEs: 'Extraído de la unidad real B1.3 de Carol: invitaciones, deseos y cultura hispana.',
+    descriptionEn: 'Drawn from Carol’s real B1.3 unit: invitations, wishes, and Hispanic celebrations.',
+    items: [
+      { id: 'cb1', es: '¡Que cumplas muchos más!', en: 'Many happy returns!', emoji: '🎉', exampleEs: '¡Feliz cumpleaños! ¡Que cumplas muchos más!', hint: 'Subjunctive wish phrase' },
+      { id: 'cb2', es: '¿Te apetece venir?', en: 'Do you feel like coming?', emoji: '💌', exampleEs: 'El viernes hago cena, ¿te apetece venir?', hint: 'Natural Spanish invitation' },
+      { id: 'cb3', es: 'Me encantaría ir', en: 'I would love to go', emoji: '🥳', exampleEs: '¡Claro! Me encantaría ir a tu fiesta.', hint: 'Polite acceptance' },
+      { id: 'cb4', es: 'Brindar por el futuro', en: 'To toast to the future', emoji: '🥂', exampleEs: 'Vamos a brindar por tu nuevo proyecto.', hint: 'brindar = to make a toast' },
+      { id: 'cb5', es: 'Soplar las velas', en: 'To blow out the candles', emoji: '🕯️', exampleEs: 'Pide un deseo antes de soplar las velas.', hint: 'Classic birthday tradition' },
+      { id: 'cb6', es: 'Que lo pases genial', en: 'Have an amazing time', emoji: '✨', exampleEs: '¡Que lo pases genial con tu familia!', hint: 'Natural B1 subjunctive wish' }
+    ]
   }
 ];
 
