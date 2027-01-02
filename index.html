@@ -1,13 +1,80 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <title>Lolo Español Arcade | Interactive Spanish Learning Games by Carol Serra</title>
-    <meta name="description" content="Play Wordwall-style wheels & match-ups, Kahoot/Blooket blitz & gold quests, Quizlet voice flashcards, and Genially cultural escape maps hosted by Lolo." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lolo Español Arcade | Interactive Spanish Learning Games by Carol Serra (ELE &amp; DELE)</title>
+    <meta name="description" content="Practice Spanish free with interactive games created by Certified DELE Examiner Carol Serra: Wordwall-style wheels &amp; match-ups, Kahoot/Blooket blitz &amp; gold quests, Quizlet voice flashcards, and cultural escape maps hosted by Lolo." />
+    <meta name="keywords" content="Spanish learning games, interactive ELE games, DELE practice games, learn Spanish free, Lolo Español Arcade, Carol Serra, Wordwall Spanish, Kahoot Spanish, Quizlet Spanish, Abu Dhabi Spanish teacher, online Spanish games" />
+    <meta name="author" content="Carol Serra Alvarez" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="theme-color" content="#168A5C" />
     <link rel="icon" type="image/jpeg" href="./mascot/lolo_welcome.jpg" />
     <link rel="manifest" href="./manifest.webmanifest" />
+
+    <!-- Canonical & Hreflang -->
+    <link rel="canonical" href="https://cubaloop.github.io/lolo-espanol-arcade/" />
+    <link rel="alternate" hreflang="en" href="https://cubaloop.github.io/lolo-espanol-arcade/" />
+    <link rel="alternate" hreflang="es" href="https://cubaloop.github.io/lolo-espanol-arcade/" />
+    <link rel="alternate" hreflang="x-default" href="https://cubaloop.github.io/lolo-espanol-arcade/" />
+
+    <!-- OpenGraph / WhatsApp / LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lolo Español Arcade" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:url" content="https://cubaloop.github.io/lolo-espanol-arcade/" />
+    <meta property="og:title" content="Lolo Español Arcade | Interactive Spanish Games by Carol Serra" />
+    <meta property="og:description" content="Free interactive Spanish games for kids, teens &amp; adults: wheels, blitz quizzes, gold quests, voice flashcards &amp; escape maps — designed by DELE Examiner Carol Serra." />
+    <meta property="og:image" content="https://cubaloop.github.io/lolo-espanol-arcade/mascot/lolo_welcome.jpg" />
+    <meta property="og:image:alt" content="Lolo mascot welcoming students to Lolo Español Arcade" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lolo Español Arcade | Interactive Spanish Learning Games" />
+    <meta name="twitter:description" content="Play Wordwall, Kahoot/Blooket, Quizlet &amp; Genially-style Spanish games hosted by Lolo — built by Carol Serra." />
+    <meta name="twitter:image" content="https://cubaloop.github.io/lolo-espanol-arcade/mascot/lolo_welcome.jpg" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Lolo Español Arcade",
+            "url": "https://cubaloop.github.io/lolo-espanol-arcade/",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Web",
+            "inLanguage": ["es", "en"],
+            "isAccessibleForFree": true,
+            "image": "https://cubaloop.github.io/lolo-espanol-arcade/mascot/lolo_welcome.jpg",
+            "description": "Interactive Spanish (ELE & DELE) learning arcade featuring spinning wheels, match-ups, blitz quizzes, gold quests, voice flashcards, and cultural escape maps hosted by Lolo.",
+            "author": {
+              "@type": "Person",
+              "name": "Carol Serra Alvarez",
+              "jobTitle": "Native Spanish Teacher & Certified DELE Examiner",
+              "url": "https://cubaloop.github.io/be-international-languages/"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "LearningResource",
+            "name": "Interactive Spanish Vocabulary, Grammar & DELE Games",
+            "learningResourceType": "Educational Game",
+            "educationalLevel": "A1–C2",
+            "inLanguage": ["es", "en"],
+            "teaches": ["Spanish vocabulary", "Spanish grammar", "DELE exam readiness", "Spanish listening & pronunciation"],
+            "url": "https://cubaloop.github.io/lolo-espanol-arcade/"
+          }
+        ]
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -15,7 +82,14 @@
     <link rel="stylesheet" crossorigin href="./assets/index-BQzBNz-D.css">
   </head>
   <body class="bg-alabaster text-ink dark:bg-obsidian dark:text-ivory antialiased transition-colors duration-200">
-    <div id="root"></div>
+    <div id="root">
+      <noscript>
+        <main style="max-width:760px;margin:40px auto;padding:20px;font-family:sans-serif;">
+          <h1>Lolo Español Arcade — Interactive Spanish Learning Games by Carol Serra</h1>
+          <p>Play free ELE &amp; DELE interactive Spanish games: spinning wheels, match-up boards, blitz quizzes, gold quests, voice flashcards, and cultural escape maps. Created by <a href="https://cubaloop.github.io/be-international-languages/">Carol Serra — Native Spanish Teacher &amp; Certified DELE Examiner</a>.</p>
+        </main>
+      </noscript>
+    </div>
     <script>
       window.SPY_SITE_ID = "lolo-espanol-arcade";
       window.SPY_SITE_NAME = "Lolo Español Arcade — Carol Serra";
